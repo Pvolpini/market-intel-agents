@@ -1,0 +1,38 @@
+# market.config.yaml
+# Configuracion base del proyecto de investigacion de mercado.
+# Valores de contexto provistos por el fundador (Pablo Volpini).
+# El Researcher y el Analyst NO deben inventar un nombre comercial.
+# Nota de formato: este YAML usa claves planas (sin anidar) por
+# restricciones del editor web usado para crear el archivo. El
+# contenido y la informacion son equivalentes a una version anidada.
+
+business.nombre_comercial: null
+business.tipo: "Productora de contenido"
+business.base_operativa: "CABA, Argentina"
+business.modalidad: "100% remoto"
+business.geografias_objetivo: ["Argentina", "Uruguay", "Chile"]
+
+fase_1.estado: "activa (lanzamiento)"
+fase_1.cliente_objetivo: "PyMEs sin equipo propio de contenido"
+fase_1.servicios: ["Contenido para redes (reels)", "Guion incluyendo speech/copy en camara", "Edicion de video", "Diseno de portadas y miniaturas"]
+
+fase_2.estado: "escala futura"
+fase_2.cliente_objetivo: "Empresas grandes, foco en posicionamiento de marca y contenido institucional"
+fase_2.servicios: ["Pre-produccion de podcast y streaming en vivo", "Produccion de podcast y streaming en vivo", "Post-produccion de podcast y streaming en vivo"]
+fase_2.caso_de_referencia_nombre: "Biosalud 360"
+fase_2.caso_de_referencia_descripcion: "Podcast institucional de salud dirigido y producido por el fundador. Caso propio, real y verificable de experiencia en produccion de podcast institucional."
+
+competidores.identificados_por_fundador: []
+competidores.tipos_a_relevar: ["Productoras chicas", "Freelancers", "Agencias de contenido y podcast"]
+competidores.geografias: ["Argentina", "Uruguay", "Chile"]
+
+pricing.referencia_propia: null
+pricing.granularidad_esperada: ["Por servicio de Fase 1", "Por servicio de Fase 2", "Por pais (AR, UY, CL)"]
+
+diferencial_de_marca.definido: false
+diferencial_de_marca.input_conocido: ["Biosalud 360 como caso de exito propio", "Background del fundador en marketing y comunicacion institucional en salud"]
+diferencial_de_marca.instruccion_para_analyst: "Proponer explicitamente 2 o 3 diferenciales de marca concretos, cruzando los gaps de mercado relevados por el Researcher con el background del fundador. No dejarlo como pendiente ni como lista abierta."
+
+pipeline.orden: ["researcher", "analyst", "reporter"]
+pipeline.orquestador: "supervisor"
+pipeline.reintentos_maximos_por_agente: 2
